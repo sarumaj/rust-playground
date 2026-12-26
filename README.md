@@ -26,3 +26,7 @@
 - [temp conv](temp_conv): A simple interactive temperature converter (°C to °F and vice versa).
 - [www](www): A multi-threaded web server using own thread pool implementation.
 - [zoo](zoo): A program using super traits and the new type pattern to implement them.
+
+## License
+
+Licensed under the MIT License ([LICENSE](LICENSE)).
